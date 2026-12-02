@@ -1,50 +1,321 @@
-# Ex.No.4-EXP 4 Generate the Prompt and evaluate that for following prompt patterns - Zero-shot Prompting.•	Few-shot Prompting - Chain of Thought -	Persona Pattern - Reverse Prompting - Graph Prompting - Active Prompting
-### DATE:                                                                            
-### REGISTER NUMBER : 
-### Aim: To write the prompt for the following prompt types and compare that with different AI tools and evaluate that using any one evaluation method (Ex. Rubrics). Zero-shot Prompting.•	Few-shot Prompting - Chain of Thought -	Persona Pattern - Reverse Prompting - Graph Prompting - Active Prompting 
+# Ex.No: 4 – Generate and Evaluate Prompts Using Different Prompt Patterns
 
-### Explanation - Any one use case from Unit 5 and write the prompt for that with the unit 2 Prompt types given above.
+### NAME: Khamalraaj S
+### REGISTER NUMBER: 212224230122
 
-Procedure:
-1.	Define the Scenario and Use Case:
-Scenario:
-The manufacturing industry is looking to reduce manual monitoring and increase efficiency through automation. The system will utilize IoT devices and embedded controllers to automate equipment, monitor performance, and enable predictive maintenance. The goal is to streamline the production process, minimize downtime, and enhance energy efficiency.
-Target Audience:
-Manufacturing companies, specifically in sectors like automotive, electronics, and food processing, where automation can significantly improve productivity.
+## AIM
 
-Main Objectives:
+To create prompts using Zero-shot, Few-shot, Chain of Thought, Persona, Reverse, Graph, and Active Prompting techniques for an IoT-based smart manufacturing use case, execute them using different AI tools, compare their generated outputs, and evaluate them using a rubric.
 
-•	Improve production efficiency by 30%.
-•	Minimize machinery downtime with predictive maintenance.
-•	Enable real-time monitoring and remote control of manufacturing systems.
-•	Reduce energy consumption by optimizing processes.
- 
-2.	Identify Prompt Patterns for Each Design Aspect:
-Idea Generation Prompts:
+## 1. SCENARIO AND USE CASE
 
-Comparative Analysis Prompt
-Definition: Asking for a comparison between two or more concepts, often highlighting similarities and differences.
-•	"Compare and contrast deep learning and machine learning."
-•	"How do renewable and non-renewable energy sources differ?"
+### Scenario
 
-Experiential Perspective Prompt:
-> 	“As a software engineer, what are the benefits of using cloud computing in your projects?”
->  “From a student’s perspective, describe the challenges of online learning.”
+The manufacturing industry aims to reduce manual monitoring and increase production efficiency through automation. The system utilizes IoT devices and embedded controllers to automate equipment, monitor performance, and enable predictive maintenance. The goal is to streamline production, minimize downtime, and improve energy efficiency.
 
-Everyday Functioning Prompts:
-*	  “Describe the role of machine learning in everyday apps like YouTube or Netflix."
-*	 	“How is encryption used in daily life when sending WhatsApp messages?”
+### Target Audience
 
-Universal Prompt Structures:
-^ 	“Explain [concept] in simple terms with an example.”
-^  “Explain the process of [task] step by step.”
+Manufacturing companies, specifically in the automotive, electronics, and food processing industries.
 
-Prompt Size Limitations:
-&  	“Translate this 5000-word essay into Tamil.”
-→ Manageable chunks: “Translate the first 1000 words into Tamil, then continue.”
-&  “Give me 50 examples of AI applications.”
-→ Adjust for size: “Give me 10 AI applications at a time.”
+### Main Objectives
 
+- Improve production efficiency by 30%.
+- Minimize machinery downtime using predictive maintenance.
+- Enable real-time monitoring and remote control of manufacturing systems.
+- Reduce energy consumption by optimizing processes.
 
+## 2. PROMPT GENERATION USING DIFFERENT PROMPT PATTERNS
 
-# Result: The various types of Prompts are executed successfully with generated the report.
+### 1. Zero-shot Prompting
+
+**Definition:** Giving an AI a task directly without providing any examples.
+
+**Prompt:**
+
+"Explain how IoT improves manufacturing automation, reduces machine downtime, and saves energy."
+
+### 2. Few-shot Prompting
+
+**Definition:** Providing a few examples to guide the AI before asking it to generate a similar response.
+
+**Prompt:**
+
+"Example: Temperature sensors prevent machine overheating. Example: Smart meters monitor electricity usage. Give three more examples of IoT applications in manufacturing."
+
+### 3. Chain of Thought Prompting
+
+**Definition:** Asking the AI to explain a process or solve a problem step by step.
+
+**Prompt:**
+
+"Explain step by step how IoT can improve manufacturing efficiency and reduce machine failures."
+
+### 4. Persona Pattern
+
+**Definition:** Assigning a specific role to the AI to generate a response from that perspective.
+
+**Prompt:**
+
+"Act as an IoT engineer and suggest an automation solution for a manufacturing industry."
+
+### 5. Reverse Prompting
+
+**Definition:** Asking the AI to generate a suitable prompt for achieving a specific task.
+
+**Prompt:**
+
+"Create a suitable prompt to generate a complete IoT-based manufacturing automation plan."
+
+### 6. Graph Prompting
+
+**Definition:** Asking the AI to represent information using a graph, flowchart, or visual structure.
+
+**Prompt:**
+
+"Create a flowchart showing how IoT sensors, controllers, machines, and monitoring systems work together in smart manufacturing."
+
+### 7. Active Prompting
+
+**Definition:** Asking the AI to collect additional information through questions before generating a solution.
+
+**Prompt:**
+
+"Ask me three questions about manufacturing requirements before suggesting an IoT automation solution."
+
+## 3. EXECUTION USING DIFFERENT AI TOOLS
+
+The seven prompts were executed using the following AI tools:
+
+1. ChatGPT
+2. Qwen
+
+Each prompt was entered into both AI tools. Their generated responses were collected and compared to understand how different prompt patterns influence AI-generated outputs.
+
+## 4. SAMPLE OUTPUTS GENERATED BY CHATGPT AND QWEN
+
+### 1. Zero-shot Prompting
+
+**ChatGPT Output:**
+
+- IoT sensors monitor machine temperature and vibration.
+- Abnormal conditions generate alerts to prevent machine failures.
+- Energy monitoring helps identify unnecessary power consumption.
+- Automated monitoring improves production efficiency.
+
+**Qwen Output:**
+
+- Connects machines using IoT sensors for real-time monitoring.
+- Predictive maintenance identifies machine wear before failure.
+- Smart monitoring identifies idle equipment.
+- Improves productivity and reduces operating costs.
+
+### 2. Few-shot Prompting
+
+**ChatGPT Output:**
+
+1. Vibration sensors detect unusual machine movement.
+2. Smart conveyor belts automate material transportation.
+3. Remote monitoring systems allow operators to monitor machines from anywhere.
+
+**Qwen Output:**
+
+1. Vibration sensors detect bearing wear in machines.
+2. RFID tags track raw materials and finished products.
+3. Ultrasonic sensors detect compressed air leaks.
+
+### 3. Chain of Thought Prompting
+
+**ChatGPT Output:**
+
+1. Install sensors on manufacturing machines.
+2. Collect temperature, vibration, and energy data.
+3. Transfer the data using embedded controllers.
+4. Display the information on a monitoring dashboard.
+5. Detect abnormal conditions and generate alerts.
+6. Perform maintenance before machine failure.
+7. Improve production efficiency and reduce downtime.
+
+**Qwen Output:**
+
+1. Install sensors to collect machine data.
+2. Transfer data through a network using cloud or edge computing.
+3. Display real-time information on a dashboard.
+4. Use AI analytics to identify abnormal conditions.
+5. Predict possible machine failures.
+6. Automatically adjust manufacturing processes.
+7. Continuously monitor and improve production.
+
+### 4. Persona Pattern
+
+**ChatGPT Output:**
+
+Suggested an IoT-based manufacturing solution using:
+
+- ESP32 or PLC controllers.
+- Temperature and vibration sensors.
+- Smart energy meters.
+- Wi-Fi connectivity and cloud dashboards.
+- Automated alerts and machine shutdown during unsafe conditions.
+
+**Qwen Output:**
+
+Suggested an IoT architecture consisting of:
+
+- Sensors for machine monitoring.
+- An IoT gateway for data collection.
+- Cloud computing and AI analytics.
+- Alerts for abnormal machine conditions.
+- Automatic machine control.
+
+### 5. Reverse Prompting
+
+**ChatGPT Output:**
+
+Generated a detailed reusable prompt instructing an IoT engineer to create a complete manufacturing automation plan. It included:
+
+- Problem identification.
+- Hardware and software requirements.
+- System architecture and block diagram.
+- Real-time monitoring.
+- Predictive maintenance.
+- Energy optimization.
+- Implementation steps and budget.
+
+**Qwen Output:**
+
+Generated a reusable prompt with placeholders for:
+
+- Factory type and number of machines.
+- Automation objectives.
+- Sensors and hardware requirements.
+- MQTT and OPC-UA connectivity.
+- Cloud and edge computing.
+- Predictive maintenance using AI.
+- Implementation roadmap, budget, and security.
+
+### 6. Graph Prompting
+
+**ChatGPT Output:**
+
+Generated a manufacturing workflow containing:
+
+1. Start the system.
+2. Collect temperature, vibration, and energy data using IoT sensors.
+3. Process data using ESP32 or PLC controllers.
+4. Send data to cloud storage.
+5. Display information on a monitoring dashboard.
+6. Check for abnormal conditions.
+7. Generate alerts or perform automatic machine control.
+8. Continue monitoring production and energy usage.
+
+**Qwen Output:**
+
+Generated the following system architecture:
+
+```text
+Manufacturing Machines
+         |
+         v
+     IoT Sensors
+         |
+         v
+ PLC / Edge Gateway
+         |
+         v
+ Cloud Analytics
+         |
+         v
+ Monitoring Dashboard
+         |
+         v
+ Alerts and Maintenance
+         |
+         v
+ Automatic Control
+         |
+         v
+ Manufacturing Machines
+```
+
+### 7. Active Prompting
+
+**ChatGPT Output:**
+
+Asked the following questions before suggesting a solution:
+
+1. What type of manufacturing industry do you operate in?
+2. What is your main problem: machine failures, energy consumption, manual operations, or low efficiency?
+3. What is your available budget?
+
+**Qwen Output:**
+
+Asked the following questions:
+
+1. What type and scale of manufacturing facility do you have?
+2. What is your biggest manufacturing problem?
+3. What is your budget and existing infrastructure, such as PLCs, sensors, and network connectivity?
+
+## 5. COMPARISON OF GENERATED OUTPUTS
+
+| Prompt Pattern | ChatGPT Observation | Qwen Observation |
+|---|---|---|
+| Zero-shot | Provided a direct explanation of IoT applications. | Explained real-time monitoring, predictive maintenance, and cost reduction. |
+| Few-shot | Suggested automation and monitoring examples. | Suggested additional industrial sensor applications. |
+| Chain of Thought | Explained the process in a logical sequence. | Included AI analytics and automatic process adjustment. |
+| Persona | Provided a detailed IoT engineer's solution. | Provided a concise IoT architecture. |
+| Reverse | Generated a detailed automation-plan prompt. | Generated a reusable prompt with configurable requirements. |
+| Graph | Generated a workflow, but its copied formatting was unclear. | Provided a readable system architecture. |
+| Active | Asked three basic requirement questions. | Asked questions about requirements and existing infrastructure. |
+
+## 6. EVALUATION USING RUBRICS
+
+Each generated output is evaluated using five criteria. Each criterion is assigned a score from 1 to 5.
+
+### Evaluation Criteria
+
+| Criteria | Description | Maximum Marks |
+|---|---|---:|
+| Relevance | How closely the output relates to the given scenario. | 5 |
+| Accuracy | Correctness of the generated information. | 5 |
+| Clarity | How easily the output can be understood. | 5 |
+| Completeness | Whether the output covers the required details. | 5 |
+| Organization | How properly the output is structured and presented. | 5 |
+| **Total** | | **25** |
+
+### Evaluation Score Comparison
+
+The following scores are suggested based on the observed sample outputs.
+
+| Prompt Pattern | ChatGPT / 25 | Qwen / 25 |
+|---|---:|---:|
+| Zero-shot | 24 | 25 |
+| Few-shot | 23 | 25 |
+| Chain of Thought | 24 | 25 |
+| Persona | 25 | 24 |
+| Reverse | 25 | 25 |
+| Graph | 16 | 25 |
+| Active | 24 | 25 |
+| **Total** | **161 / 175** | **174 / 175** |
+
+### Overall Evaluation
+
+| AI Tool | Total Marks | Percentage |
+|---|---:|---:|
+| ChatGPT | 161 / 175 | 92% |
+| Qwen | 174 / 175 | 99.43% |
+
+## 7. RESULT ANALYSIS
+
+- **Zero-shot Prompting:** Both tools provided direct explanations of IoT applications in manufacturing.
+- **Few-shot Prompting:** Both tools generated additional industrial IoT examples based on the given examples.
+- **Chain of Thought Prompting:** Both tools explained the manufacturing automation process step by step.
+- **Persona Pattern:** Both tools suggested IoT automation solutions from an engineer's perspective.
+- **Reverse Prompting:** Both tools generated reusable prompts for creating detailed manufacturing automation plans.
+- **Graph Prompting:** Both tools represented the manufacturing system workflow. Qwen provided a clearer text-based architecture in the observed output.
+- **Active Prompting:** Both tools collected manufacturing requirements before suggesting a solution.
+
+Based on the suggested rubric scores, Qwen achieved a higher overall score than ChatGPT. However, both tools generated useful responses for the selected manufacturing use case.
+
+## RESULT
+
+The seven prompt patterns were successfully created and executed using ChatGPT and Qwen for the IoT-based smart manufacturing use case. The generated sample outputs were compared and evaluated using a rubric based on relevance, accuracy, clarity, completeness, and organization. Qwen achieved a higher overall evaluation score in this comparison.
